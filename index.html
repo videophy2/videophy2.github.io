@@ -580,7 +580,7 @@
         <div>
           <h2 class="title is-3" id="leaderboard_test">Leaderboard on Video Generation Models</h2>
           <div class="content">
-            <p class="mt-3">Scores are joint: the percentage of test prompts whose video both follows the prompt (SA &ge; 4) and is physically plausible (PC &ge; 4). PA and OI are the physical-activity and object-interaction categories. Last updated November 2026.</p>
+            <p class="mt-3">Scores are joint: the percentage of test prompts whose video both follows the prompt (SA &ge; 4) and is physically plausible (PC &ge; 4). PA and OI are the physical-activity and object-interaction categories. Last updated December 2026.</p>
               <h3>Human Leaderboard</h3>
               <table class="js-sort-table" id="results_human">
                 <tr><td class="js-sort-number"><strong>#</strong></td><td><strong>Model</strong></td><td><strong>Type</strong></td><td class="js-sort-number"><strong>All</strong></td><td class="js-sort-number"><strong>Hard</strong></td><td class="js-sort-number"><strong>PA</strong></td><td class="js-sort-number"><strong>OI</strong></td></tr>
@@ -596,13 +596,14 @@
               <p>VideoPhy-2-AutoEval scores we computed on the videos from our paper (<a href="static/data/videophy2_autoeval_scores.csv">per-video scores</a>). Videos were generated from the upsampled captions; semantic adherence is scored against the original caption, matching our human evaluation. AutoEval scores are not directly comparable with human scores.</p>
               <table class="js-sort-table" id="results_autoeval">
                 <tr><td class="js-sort-number"><strong>#</strong></td><td><strong>Model</strong></td><td><strong>Type</strong></td><td class="js-sort-number"><strong>All</strong></td><td class="js-sort-number"><strong>Hard</strong></td></tr>
-                <tr><td>1</td><td><b>Sora&dagger;</b></td><td>Closed</td><td><b class="best-score-text">21.7</b></td><td>5.3</td></tr>
-                <tr><td>2</td><td><b>Hunyuan-13B</b></td><td>Open</td><td>19.6</td><td><b class="best-score-text">6.2</b></td></tr>
-                <tr><td>3</td><td><b>CogVideoX-5B</b></td><td>Open</td><td>19.5</td><td>5.1</td></tr>
-                <tr><td>4</td><td><b>Ray2&dagger;</b></td><td>Closed</td><td>17.5</td><td>5.0</td></tr>
-                <tr><td>5</td><td><b>Wan2.1-14B</b></td><td>Open</td><td>16.9</td><td>2.2</td></tr>
-                <tr><td>6</td><td><b>VideoCrafter-2</b></td><td>Open</td><td>16.4</td><td>3.6</td></tr>
-                <tr><td>7</td><td><b>Cosmos-Diff-7B</b></td><td>Open</td><td>14.7</td><td>3.4</td></tr>
+                <tr><td>1</td><td><b><a href="https://github.com/cscsysu/VWA-World">VWA-World</a></b> <a href="https://huggingface.co/datasets/kirin030/videophy2_submission">(videos)</a></td><td>Closed</td><td><b class="best-score-text">44.8</b></td><td><b class="best-score-text">29.8</b></td></tr>
+                <tr><td>2</td><td><b>Sora&dagger;</b></td><td>Closed</td><td>21.7</td><td>5.3</td></tr>
+                <tr><td>3</td><td><b>Hunyuan-13B</b></td><td>Open</td><td>19.6</td><td><b class="best-score-text">6.2</b></td></tr>
+                <tr><td>4</td><td><b>CogVideoX-5B</b></td><td>Open</td><td>19.5</td><td>5.1</td></tr>
+                <tr><td>5</td><td><b>Ray2&dagger;</b></td><td>Closed</td><td>17.5</td><td>5.0</td></tr>
+                <tr><td>6</td><td><b>Wan2.1-14B</b></td><td>Open</td><td>16.9</td><td>2.2</td></tr>
+                <tr><td>7</td><td><b>VideoCrafter-2</b></td><td>Open</td><td>16.4</td><td>3.6</td></tr>
+                <tr><td>8</td><td><b>Cosmos-Diff-7B</b></td><td>Open</td><td>14.7</td><td>3.4</td></tr>
               </table>
               <p class="is-size-7">&dagger; Sora was evaluated on a 60-prompt subset through its UI (no API); Ray2 on 394 prompts due to API budget.</p>
               <h3>Results Reported in Other Papers</h3>
